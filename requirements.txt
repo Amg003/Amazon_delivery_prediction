@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+mlflow
+matplotlib
+seaborn
+xgboost   # optional if you used it
+python-dotenv

@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data files
+data/
+*.csv
+*.xlsx
+
+# Models (optional if <100MB)
+models/*.joblib
+models/*.pkl
+
+# MLflow runs
+mlruns/
+
+# Secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
